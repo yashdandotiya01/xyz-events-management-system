@@ -37,7 +37,7 @@ jobs:
           appSourcePath: ${{ github.workspace }}
           _dockerfilePathKey_: _dockerfilePath_
           _targetLabelKey_: _targetLabel_
-          registryUrl: 
+          registryUrl: xyzeventsacr2026.azurecr.io 
           registryUsername: ${{ secrets.XYZEVENTSAPP_REGISTRY_USERNAME }}
           registryPassword: ${{ secrets.XYZEVENTSAPP_REGISTRY_PASSWORD }}
           containerAppName: xyz-events-app
